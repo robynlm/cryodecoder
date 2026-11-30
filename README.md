@@ -53,6 +53,12 @@ python -m venv .env
 .env\Scripts\activate
 ```
 
+or the Mac or Linux equivalent:
+
+```bash
+source .env/bin/activate
+```
+
 And install cryodecoder using the following command:
 
 ```bash
