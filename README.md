@@ -1,4 +1,7 @@
 # Cryodecoder
+
+<a href="https://chilcardiff.github.io/cryodecoder/index.html"><img src="https://img.shields.io/badge/docs-available-blue?logo=readthedocs"/></a>
+
 Decoding raw data CHIL instruments and dataloggers.
 
 ## Quickstart
